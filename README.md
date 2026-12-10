@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/https://i.pinimg.com/originals/ed/40/75/ed4075f3894b12b8b3e7c6aa95c312a5.gifmi-banner.gif" alt="Descripción del GIF" width="600" />
+</p>
+
 ## Hi there 👋
 
 <!--
